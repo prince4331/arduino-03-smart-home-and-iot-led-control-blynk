@@ -1,0 +1,4 @@
+﻿Title: LED Control Blynk
+Overview: Blynk Edgent firmware for OTA-enabled LED automation with configurable provisioning workflow.
+Hardware: ESP8266 NodeMCU, Blynk app, LED strips or relay outputs.
+Notes: Headers in this folder expose OTA, config portal, and indicator logic—adjust per deployment.
